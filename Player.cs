@@ -56,6 +56,13 @@ public class Player
         if (Health > MaxHealth)
             Health = MaxHealth;
     }
+    public int Kills { get; private set; }
+
+// Засчитывает одного убитого монстра.
+public void AddKill()
+{
+    Kills++;
+}
 
     public void AddGold(int amount)
     {
